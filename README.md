@@ -8,6 +8,11 @@ Este es un repositorio donde he programado desde cero la Home de Tinder directam
 [![Github Repository](https://img.shields.io/static/v1?label=&message=Github%20Repository&color=000000&style=for-the-badge&logo=github&logoColor=white)](https://eduardofierropro.github.io/Tinder/)
 [![Youtube](https://img.shields.io/static/v1?label=&message=ver%20en%20youtube&color=FF0000&logo=youtube&logoColor=white&style=for-the-badge)](https://www.youtube.com/watch?v=L6u094Hrzyo)
 
+## 🌐 Aprende más en eduardofierro.pro
+
+- Lección en vídeo: [Tinder desde cero](https://eduardofierro.pro/cursos/proyectos-desde-cero/tinder)
+- Curso gratis: [Proyectos web desde cero](https://eduardofierro.pro/cursos/proyectos-desde-cero)
+
 ## Tecnologías usadas
 
 ![HTML](https://img.shields.io/static/v1?label=&message=Html&color=orange&logo=html5&logoColor=white&style=for-the-badge)
